@@ -41,7 +41,7 @@ Authors:
 Other contributors:
 \itemize{
   \item Francisco J. Goerlich (\href{https://orcid.org/0000-0003-1626-525X}{ORCID}) [contributor]
-  \item Gobierno de Navarra (\href{https://ror.org/025qq4838}{ROR}) (Provider of cadastral data and INSPIRE services through SITNA) [data contributor]
+  \item Gobierno de Navarra (ROR: 025qq4838, \verb{https://ror.org/025qq4838}) (Provider of cadastral data and INSPIRE services through SITNA) [data contributor]
 }
 
 }
