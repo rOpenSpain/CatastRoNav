@@ -61,6 +61,6 @@ Other contributors:
 - Francisco J. Goerlich ([ORCID](https://orcid.org/0000-0003-1626-525X))
   \[contributor\]
 
-- Gobierno de Navarra ([ROR](https://ror.org/025qq4838)) (Provider of
-  cadastral data and INSPIRE services through SITNA) \[data
+- Gobierno de Navarra (ROR: 025qq4838, `https://ror.org/025qq4838`)
+  (Provider of cadastral data and INSPIRE services through SITNA) \[data
   contributor\]
