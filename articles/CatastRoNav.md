@@ -79,6 +79,8 @@ stadium <- catrnav_wfs_get_buildings_bbox(
 # Transform to the WMS query CRS.
 
 stadium_parcel_pr <- sf::st_transform(stadium, 3857)
+#> Error in `UseMethod()`:
+#> ! no applicable method for 'st_transform' applied to an object of class "NULL"
 
 # Extract parcel label imagery.
 
@@ -87,6 +89,8 @@ labs <- catrnav_wms_get_layer(
   what = "parcel",
   srs = 3857
 )
+#> Error:
+#> ! object 'stadium_parcel_pr' not found
 
 # Plot the layers.
 library(tidyterra) # Plot SpatRaster layers.
@@ -95,14 +99,10 @@ ggplot() +
   geom_spatraster_rgb(data = labs) +
   geom_sf(data = stadium, fill = "red", alpha = .5) +
   coord_sf(crs = 25830)
+#> Error in `geom_spatraster_rgb()`:
+#> ! `tidyterra::geom_spatraster_rgb()` only works with <SpatRaster>
+#>   objects, not <function>. See `?terra::rast()`.
 ```
-
-![Map with building footprints in translucent red over cadastral parcel
-boundaries and numeric parcel labels. Longitude is on the horizontal
-axis and latitude on the vertical axis. The overlay locates buildings
-within parcels around El Sadar Stadium. ](./sadar-1.png)
-
-Figure 1: Cadastral layers around El Sadar Stadium
 
 ### Thematic maps
 
@@ -139,18 +139,14 @@ Then, we crop the buildings to the buffer created earlier:
 # Crop buildings.
 
 dataviz <- st_intersection(pamp_bu, pamp_buff)
+#> Error in `UseMethod()`:
+#> ! no applicable method for 'st_intersection' applied to an object of class "NULL"
 
 ggplot(dataviz) +
   geom_sf()
+#> Error:
+#> ! object 'dataviz' not found
 ```
-
-![Map of building footprints clipped to a 1,250 m buffer around central
-Pamplona. Longitude is on the horizontal axis and latitude on the
-vertical axis. Dense, small footprints cluster near the upper center,
-while larger, more widely spaced buildings appear toward the edges.
-](./minimal-1.png)
-
-Figure 2: Buildings within the Pamplona buffer
 
 Next, we extract the construction year from the `beginning` column:
 
@@ -158,16 +154,24 @@ Next, we extract the construction year from the `beginning` column:
 
 # Extract the first four characters.
 year <- substr(dataviz$beginning, 1, 4)
+#> Error:
+#> ! object 'dataviz' not found
 
 # Replace entries that do not look like years with "0000".
 year[!(year %in% 0:2500)] <- "0000"
+#> Error:
+#> ! object 'year' not found
 
 # Convert the years to integers.
 year <- as.integer(year)
+#> Error:
+#> ! object 'year' not found
 
 # Add a new column.
 dataviz <- dataviz |>
   mutate(year = year)
+#> Error:
+#> ! object 'dataviz' not found
 ```
 
 Finally, we group the data by construction year and create the
@@ -180,10 +184,14 @@ dataviz <- dataviz |>
   mutate(
     year_cat = cut(year, breaks = c(0, seq(1900, 2030, by = 10)), dig.lab = 4)
   )
+#> Error:
+#> ! object 'dataviz' not found
 
 # Adjust the color palette.
 
 dataviz_pal <- hcl.colors(length(levels(dataviz$year_cat)), "Spectral")
+#> Error:
+#> ! object 'dataviz' not found
 
 ggplot(dataviz) +
   geom_sf(aes(fill = year_cat), color = NA) +
@@ -209,16 +217,9 @@ ggplot(dataviz) +
     ),
     plot.margin = margin(r = 40, l = 40)
   )
+#> Error:
+#> ! object 'dataviz' not found
 ```
-
-![Thematic map of building footprints colored by construction period,
-with a legend on the right and no coordinate axes. Classes cover years
-up to 1900 and subsequent decades through 2030. Buildings from 1900 or
-earlier cluster in the historic center, while later periods predominate
-in surrounding neighborhoods, illustrating outward urban growth.
-](./dataviz-1.png)
-
-Figure 3: Urban growth in Pamplona
 
 ## References
 

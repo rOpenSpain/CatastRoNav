@@ -201,6 +201,10 @@ bu <- catrnav_wms_get_layer(
   srs = 4326,
   what = "building"
 )
+#> Error in httr2::req_perform(...): Failed to perform HTTP request.
+#> Caused by error in `curl::curl_fetch_memory()`:
+#> ! Timeout was reached [inspire.navarra.es]:
+#> Failed to connect to inspire.navarra.es port 443 after 134494 ms: Could not connect to server
 
 library(mapSpain)
 library(ggplot2)
@@ -213,7 +217,7 @@ library(tidyterra)
 
 ggplot() +
   geom_spatraster_rgb(data = bu)
-
+#> Error: object 'bu' not found
 
 # Download cadastral parcels.
 parc <- catrnav_wms_get_layer(
@@ -221,9 +225,13 @@ parc <- catrnav_wms_get_layer(
   srs = 4326,
   what = "parcel"
 )
+#> Error in httr2::req_perform(...): Failed to perform HTTP request.
+#> Caused by error in `curl::curl_fetch_memory()`:
+#> ! Timeout was reached [inspire.navarra.es]:
+#> Failed to connect to inspire.navarra.es port 443 after 132925 ms: Could not connect to server
 
 ggplot() +
   geom_spatraster_rgb(data = parc)
-
+#> Error: object 'parc' not found
 # }
 ```

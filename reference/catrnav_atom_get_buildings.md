@@ -92,8 +92,9 @@ Work with cadastral buildings:
 ``` r
 
 s <- catrnav_atom_get_buildings("Iru<U+00F1>a")
-#> ! No municipality matched the pattern "Iru<U+00F1>a".
-#> ℹ Check available municipalities with `catrnav_atom_get_buildings_db_all()`.
+#> ✖ The download request could not be completed.
+#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [filescartografia.navarra.es]: Failed to connect to filescartografia.navarra.es port 443 after 134960 ms: Could not connect to server
+#> Returning `NULL` because the download failed.
 
 library(ggplot2)
 

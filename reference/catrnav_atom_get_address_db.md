@@ -84,18 +84,8 @@ Work with cadastral addresses:
 
 ``` r
 catrnav_atom_get_address_db_all()
-#> # A tibble: 272 × 3
-#>    munic                            url                      date               
-#>    <chr>                            <chr>                    <dttm>             
-#>  1 001 Abáigar                      https://filescartografi… 2026-06-30 13:45:03
-#>  2 002 Abárzuza / Abartzuza         https://filescartografi… 2026-06-30 13:45:03
-#>  3 003 Abaurregaina / Abaurrea Alta https://filescartografi… 2026-06-30 13:45:03
-#>  4 004 Abaurrepea / Abaurrea Baja   https://filescartografi… 2026-06-30 13:45:03
-#>  5 005 Aberin                       https://filescartografi… 2026-06-30 13:45:03
-#>  6 006 Ablitas                      https://filescartografi… 2026-06-30 13:45:03
-#>  7 007 Adiós                        https://filescartografi… 2026-06-30 13:45:03
-#>  8 008 Aguilar de Codés             https://filescartografi… 2026-06-30 13:45:03
-#>  9 009 Aibar / Oibar                https://filescartografi… 2026-06-30 13:45:03
-#> 10 010 Altsasu / Alsasua            https://filescartografi… 2026-06-30 13:45:03
-#> # ℹ 262 more rows
+#> ✖ The download request could not be completed.
+#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [filescartografia.navarra.es]: Failed to connect to filescartografia.navarra.es port 443 after 133706 ms: Could not connect to server
+#> Returning `NULL` because the download failed.
+#> NULL
 ```
