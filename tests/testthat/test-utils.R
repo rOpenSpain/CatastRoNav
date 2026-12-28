@@ -7,7 +7,13 @@ test_that("ensure_null() normalizes empty values", {
 })
 
 test_that("make_msg() validates and emits messages", {
-  expect_snapshot(make_msg("info", TRUE, "Informative message."))
+  expect_snapshot({
+    make_msg("info", TRUE, "Informative message.")
+    make_msg("danger", TRUE, "Danger message.")
+    make_msg("success", TRUE, "Success message.")
+    make_msg("warning", TRUE, "Warning message.")
+    make_msg("generic", TRUE, "Generic message.")
+  })
   expect_silent(make_msg("info", FALSE, "Hidden message."))
   expect_snapshot(error = TRUE, make_msg("info", NA, "Invalid message."))
 })

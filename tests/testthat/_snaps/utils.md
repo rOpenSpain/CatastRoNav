@@ -4,6 +4,22 @@
       make_msg("info", TRUE, "Informative message.")
     Message
       i Informative message.
+    Code
+      make_msg("danger", TRUE, "Danger message.")
+    Message
+      x Danger message.
+    Code
+      make_msg("success", TRUE, "Success message.")
+    Message
+      v Success message.
+    Code
+      make_msg("warning", TRUE, "Warning message.")
+    Message
+      ! Warning message.
+    Code
+      make_msg("generic", TRUE, "Generic message.")
+    Message
+      > Generic message.
 
 ---
 

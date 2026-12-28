@@ -115,6 +115,17 @@ test_that("WMS providers map layers, styles and options", {
 
   catrnav_wms_get_layer(
     c(-1, -1, 1, 1),
+    what = "parcel",
+    cache_dir = cache_dir
+  )
+  expect_match(
+    env$received$type$q,
+    "styles=CP:CP.CadastralParcel.Default",
+    fixed = TRUE
+  )
+
+  catrnav_wms_get_layer(
+    c(-1, -1, 1, 1),
     what = "address",
     cache_dir = cache_dir
   )
