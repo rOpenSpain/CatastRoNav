@@ -55,5 +55,5 @@ Config/testthat/parallel: true
 Copyright: See file COPYRIGHTS
 Encoding: UTF-8
 X-schema.org-isPartOf: https://ropenspain.es/
-X-schema.org-keywords: api, catastro, navarra, r, r-package, ropenspain, rstats,
-    spain, spatial
+X-schema.org-keywords: api, catastro, navarra, r, r-package, ropenspain,
+    rstats, spain, spatial
