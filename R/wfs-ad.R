@@ -10,14 +10,6 @@
 #' [catrnav_set_cache_dir()] cache. Repeated queries reuse the cached file.
 #' Clear the cache with [catrnav_clear_cache()] to download fresh results.
 #'
-#' @inheritParams CatastRo::catr_wfs_get_address_bbox x verbose
-#' @param srs The CRS to use for the query. Defaults to `4326`. See **Bounding
-#'   box**.
-#' @param count A positive whole number specifying the maximum number of
-#'   features to return. If `NULL`, the service default applies.
-#'
-#' @inherit CatastRo::catr_wfs_get_address_bbox return
-#'
 #' @section API limits:
 #' The service returns a maximum of 5,000 features by default. Use `count` to
 #' request a smaller result.
@@ -26,6 +18,14 @@
 #' ```
 #'
 #' @inherit catrnav_atom_get_address_db_all source
+#'
+#' @inheritParams CatastRo::catr_wfs_get_address_bbox x verbose
+#' @param srs The CRS to use for the query. Defaults to `4326`. See **Bounding
+#'   box**.
+#' @param count A positive whole number specifying the maximum number of
+#'   features to return. If `NULL`, the service default applies.
+#'
+#' @inherit CatastRo::catr_wfs_get_address_bbox return
 #'
 #' @seealso
 #' [catrnav_atom_get_address()] downloads all addresses for a municipality.
@@ -37,9 +37,8 @@
 #' @family addresses
 #'
 #' @rdname catrnav_wfs_get_address
-#'
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examplesIf run_example() && requireNamespace("ggplot2", quietly = TRUE)
 #' downtown <- c(-1.646812, 42.814528, -1.638036, 42.820320)

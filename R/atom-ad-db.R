@@ -32,9 +32,8 @@
 #' @family addresses
 #'
 #' @rdname catrnav_atom_get_address_db
-#'
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examplesIf run_example()
 #' catrnav_atom_get_address_db_all()

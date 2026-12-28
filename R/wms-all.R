@@ -7,19 +7,6 @@
 #' @details
 #' Returns `NULL` if the request cannot run or no image can be retrieved.
 #'
-#' @inheritParams catrnav_wfs_get_address_bbox x srs verbose
-#' @inheritParams catrnav_atom_get_address_db_all update_cache cache_dir
-#' @inheritParams CatastRo::catr_wms_get_layer crop options
-#' @inheritDotParams mapSpain::esp_get_tiles res:mask
-#' @param what WMS layer to download. See **Layers and styles**.
-#' @param styles Style to apply to the selected WMS layer. See
-#'   **Layers and styles**.
-#'
-#' @returns A [`SpatRaster`][terra::rast] with three RGB or four RGBA layers.
-#'   Returns [`NULL`][base::NULL] if the request cannot run or no image can be
-#'   retrieved. See [terra::RGB()].
-#'
-#' @inheritSection CatastRo::catr_wms_get_layer Bounding box
 #' @section Layers and styles:
 #'
 #' ## Layers
@@ -37,6 +24,20 @@
 #'
 #' @inherit catrnav_atom_get_address_db_all source
 #'
+#' @inheritParams catrnav_wfs_get_address_bbox x srs verbose
+#' @inheritParams catrnav_atom_get_address_db_all update_cache cache_dir
+#' @inheritParams CatastRo::catr_wms_get_layer crop options
+#' @inheritDotParams mapSpain::esp_get_tiles res:mask
+#' @param what WMS layer to download. See **Layers and styles**.
+#' @param styles Style to apply to the selected WMS layer. See
+#'   **Layers and styles**.
+#'
+#' @returns A [`SpatRaster`][terra::rast] with three RGB or four RGBA layers.
+#'   Returns [`NULL`][base::NULL] if the request cannot run or no image can be
+#'   retrieved. See [terra::RGB()].
+#'
+#' @inheritSection CatastRo::catr_wms_get_layer Bounding box
+#'
 #' @seealso
 #' - [catrnav_wfs_get_address_bbox()], [catrnav_wfs_get_buildings_bbox()] and
 #'   [catrnav_wfs_get_parcels_bbox()] retrieve individual spatial features
@@ -53,9 +54,8 @@
 #' @family addresses
 #' @family buildings
 #' @family parcels
-#'
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examplesIf run_example()
 #' \donttest{

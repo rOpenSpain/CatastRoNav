@@ -14,14 +14,6 @@
 #' path to a configuration file under
 #' [tools::R_user_dir()] with `"CatastRoNav"` and `"config"`.
 #'
-#' @inheritParams CatastRo::catr_set_cache_dir cache_dir install verbose
-#' @param overwrite A logical value indicating whether to overwrite an existing
-#'   `CATASTRONAV_CACHE_DIR` value.
-#'
-#' @returns `catrnav_set_cache_dir()` returns a [character][base::character]
-#'   string containing the cache path, invisibly. This function is primarily
-#'   called for its side effects.
-#'
 #' @section Caching strategies:
 #'
 #' Source files are always cached after download. \pkg{CatastRoNav} implements
@@ -62,6 +54,14 @@
 #' If a download fails, use `verbose = TRUE` to inspect the request and
 #' [catrnav_detect_cache_dir()] to identify the active cache path.
 #'
+#' @inheritParams CatastRo::catr_set_cache_dir cache_dir install verbose
+#' @param overwrite A logical value indicating whether to overwrite an existing
+#'   `CATASTRONAV_CACHE_DIR` value.
+#'
+#' @returns `catrnav_set_cache_dir()` returns a [character][base::character]
+#'   string containing the cache path, invisibly. This function is primarily
+#'   called for its side effects.
+#'
 #' @note
 #' The configuration location has moved from
 #' `rappdirs::user_config_dir("CatastRoNav", "R")` to
@@ -81,9 +81,8 @@
 #' @family cache_utilities
 #'
 #' @rdname catrnav_set_cache_dir
-#'
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examples
 #'
@@ -175,9 +174,8 @@ catrnav_set_cache_dir <- function(
 #'   string containing the cache path used in the current session.
 #'
 #' @rdname catrnav_set_cache_dir
-#'
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examples
 #'
@@ -219,9 +217,8 @@ catrnav_detect_cache_dir <- function() {
 #' @family cache_utilities
 #'
 #' @rdname catrnav_clear_cache
-#'
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examples
 #'

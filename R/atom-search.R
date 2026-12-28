@@ -20,9 +20,8 @@
 #'
 #' @family atom_services
 #' @family search_tools
-#'
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examplesIf run_example()
 #' catrnav_atom_search_munic("Pamplona")

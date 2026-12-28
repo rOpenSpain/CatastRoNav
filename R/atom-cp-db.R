@@ -23,9 +23,8 @@
 #' @family parcels
 #'
 #' @rdname catrnav_atom_get_parcels_db
-#'
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examplesIf run_example()
 #' catrnav_atom_get_parcels_db_all()

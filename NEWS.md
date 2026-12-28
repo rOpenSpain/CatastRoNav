@@ -1,6 +1,6 @@
 # CatastRoNav (development version)
 
-- The minimum supported **R** version is now 4.2.0.
+- The minimum required **R** version is now 4.2.0.
 - **CatastRoNav** users can now configure HTTP timeout and SSL verification with the `CATASTRONAV_TIMEOUT` and `CATASTRONAV_SSL_VERIFY` environment variables. The existing `catastronav_timeout` and `catastronav_ssl_verify` options still take precedence.
 - Downloads now use separate cache subdirectories and preserve valid ATOM files if an update fails. **CatastRoNav** now requires **CatastRo** 1.1.0 or later.
 - ATOM downloads now check file sizes with HEAD requests, report downloads larger than 20 MB and handle HTTP and transport failures consistently with **CatastRo**. Unexpected internal errors are no longer converted to `NULL`.
@@ -23,7 +23,7 @@
 - The minimum supported **R** version is now 4.1.0.
 - The vignette was migrated to **Quarto**.
 - `catrnav_atom_get_address()`, `catrnav_atom_get_buildings()` and `catrnav_atom_get_parcels()` now select the closest municipality when a pattern matches multiple names and report the alternatives. Calls with `cache = FALSE` use temporary files and invalid arguments produce informative errors.
-- `catrnav_atom_get_address()`, `catrnav_atom_get_address_db_all()`, `catrnav_atom_get_buildings()` and `catrnav_atom_get_buildings_db_all()` add ATOM capabilities for buildings and addresses (#11, #12) by \@fgoerlich.
+- `catrnav_atom_get_address()`, `catrnav_atom_get_address_db_all()`, `catrnav_atom_get_buildings()` and `catrnav_atom_get_buildings_db_all()` add ATOM capabilities for buildings and addresses (@fgoerlich, #11, #12).
 - `catrnav_atom_search_munic()` now searches the ATOM index by municipality name or cadastral code and returns all matches ordered by proximity.
 - `catrnav_clear_cache()` now validates its arguments and reports the size of deleted cached data when `verbose = TRUE`.
 - `catrnav_detect_cache_dir()` now reports the active cache directory.

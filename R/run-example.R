@@ -11,9 +11,8 @@
 #'   running on CRAN, `FALSE` otherwise.
 #'
 #' @keywords internal
-#'
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examples
 #' run_example()
