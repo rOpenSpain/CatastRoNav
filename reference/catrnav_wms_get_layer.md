@@ -204,7 +204,7 @@ bu <- catrnav_wms_get_layer(
 #> Error in httr2::req_perform(...): Failed to perform HTTP request.
 #> Caused by error in `curl::curl_fetch_memory()`:
 #> ! Timeout was reached [inspire.navarra.es]:
-#> Failed to connect to inspire.navarra.es port 443 after 134494 ms: Could not connect to server
+#> Failed to connect to inspire.navarra.es port 443 after 134243 ms: Could not connect to server
 
 library(mapSpain)
 library(ggplot2)
@@ -228,7 +228,7 @@ parc <- catrnav_wms_get_layer(
 #> Error in httr2::req_perform(...): Failed to perform HTTP request.
 #> Caused by error in `curl::curl_fetch_memory()`:
 #> ! Timeout was reached [inspire.navarra.es]:
-#> Failed to connect to inspire.navarra.es port 443 after 132939 ms: Could not connect to server
+#> Failed to connect to inspire.navarra.es port 443 after 136189 ms: Could not connect to server
 
 ggplot() +
   geom_spatraster_rgb(data = parc)
