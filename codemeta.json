@@ -287,7 +287,7 @@
   },
   "isPartOf": "https://ropenspain.es/",
   "keywords": ["api", "catastro", "navarra", "r", "r-package", "ropenspain", "rstats", "spain", "spatial"],
-  "fileSize": "1330.623KB",
+  "fileSize": "1151.606KB",
   "citation": [
     {
       "@type": "SoftwareSourceCode",
