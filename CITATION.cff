@@ -46,14 +46,15 @@ contact:
   email: diego.hernangomezherrero@gmail.com
   orcid: https://orcid.org/0000-0001-8457-4658
 keywords:
+- api
 - catastro
-- maps
 - navarra
 - r
 - r-package
-- r-stats
 - ropenspain
+- rstats
 - spain
+- spatial
 references:
 - type: software
   title: 'R: A Language and Environment for Statistical Computing'

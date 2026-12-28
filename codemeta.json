@@ -286,7 +286,7 @@
     "SystemRequirements": null
   },
   "isPartOf": "https://ropenspain.es/",
-  "keywords": ["catastro", "maps", "navarra", "r", "r-package", "r-stats", "ropenspain", "spain"],
+  "keywords": ["api", "catastro", "navarra", "r", "r-package", "ropenspain", "rstats", "spain", "spatial"],
   "fileSize": "1150.76KB",
   "citation": [
     {
