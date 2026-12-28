@@ -84,7 +84,7 @@ implied.
 Data source: [**SITNA** – Government of
 Navarre](https://geoportal.navarra.es/es/inspire).
 
-## Examples
+## Usage
 
 ### Retrieve features with the WFS service
 
@@ -153,6 +153,14 @@ path:
 catrnav_atom_get_parcels(201, cache_dir = tempdir())
 ```
 
+## Contributing
+
+See the [source code and issue
+tracker](https://github.com/rOpenSpain/CatastRoNav) on **GitHub** and
+the [contributing
+guide](https://ropenspain.github.io/CatastRoNav/CONTRIBUTING.html)
+before proposing changes.
+
 ## Citation
 
 Hernangómez D (2026). *CatastRoNav: Interface to the INSPIRE Services of
@@ -173,11 +181,6 @@ A **BibTeX** entry for **LaTeX** users is:
   abstract = {Provides access to public spatial data from the Cadastre of Navarre through its INSPIRE ATOM feeds, Web Feature Service and Web Map Service endpoints provided by the Government of Navarre through the Sistema de Información Territorial de Navarra (SITNA). Supports complete municipal dataset downloads, bounding box feature queries and georeferenced map image downloads for addresses, buildings and cadastral parcels.},
 }
 ```
-
-## Contributing
-
-See the [source code and issue
-tracker](https://github.com/rOpenSpain/CatastRoNav) on **GitHub**.
 
 ## See also
 

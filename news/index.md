@@ -2,7 +2,7 @@
 
 ## CatastRoNav (development version)
 
-- The minimum supported **R** version is now 4.2.0.
+- The minimum required **R** version is now 4.2.0.
 - **CatastRoNav** users can now configure HTTP timeout and SSL
   verification with the `CATASTRONAV_TIMEOUT` and
   `CATASTRONAV_SSL_VERIFY` environment variables. The existing
@@ -87,9 +87,9 @@
   and
   [`catrnav_atom_get_buildings_db_all()`](https://ropenspain.github.io/CatastRoNav/reference/catrnav_atom_get_buildings_db.md)
   add ATOM capabilities for buildings and addresses
-  ([\#11](https://github.com/rOpenSpain/CatastRoNav/issues/11),
-  [\#12](https://github.com/rOpenSpain/CatastRoNav/issues/12)) by
-  [@fgoerlich](https://github.com/fgoerlich).
+  ([@fgoerlich](https://github.com/fgoerlich),
+  [\#11](https://github.com/rOpenSpain/CatastRoNav/issues/11),
+  [\#12](https://github.com/rOpenSpain/CatastRoNav/issues/12)).
 - [`catrnav_atom_search_munic()`](https://ropenspain.github.io/CatastRoNav/reference/catrnav_atom_search_munic.md)
   now searches the ATOM index by municipality name or cadastral code and
   returns all matches ordered by proximity.
