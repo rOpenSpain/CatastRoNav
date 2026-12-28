@@ -78,14 +78,14 @@ Query ATOM INSPIRE services:
 ``` r
 catrnav_atom_search_munic("Pamplona")
 #> ✖ The download request could not be completed.
-#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [filescartografia.navarra.es]: Failed to connect to filescartografia.navarra.es port 443 after 135020 ms: Could not connect to server
+#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [filescartografia.navarra.es]: Failed to connect to filescartografia.navarra.es port 443 after 135016 ms: Could not connect to server
 #> Returning `NULL` because the download failed.
 #> NULL
 
 # Search using a numeric cadastral code.
 catrnav_atom_search_munic(201)
 #> ✖ The download request could not be completed.
-#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [filescartografia.navarra.es]: Failed to connect to filescartografia.navarra.es port 443 after 135133 ms: Could not connect to server
+#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [filescartografia.navarra.es]: Failed to connect to filescartografia.navarra.es port 443 after 135132 ms: Could not connect to server
 #> Returning `NULL` because the download failed.
 #> NULL
 ```

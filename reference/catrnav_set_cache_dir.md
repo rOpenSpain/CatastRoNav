@@ -150,27 +150,27 @@ Manage the local cache:
 # Caution! This modifies your current state.
 # \dontrun{
 my_cache <- catrnav_detect_cache_dir()
-#> ℹ /tmp/Rtmpgi1IoE/CatastRoNav
+#> ℹ /tmp/RtmpYugdQE/CatastRoNav
 
 example_cache <- file.path(tempdir(), "example", "cache")
 catrnav_set_cache_dir(example_cache)
-#> ℹ CatastRoNav cache directory is /tmp/Rtmpgi1IoE/example/cache.
+#> ℹ CatastRoNav cache directory is /tmp/RtmpYugdQE/example/cache.
 #> ℹ To reuse this cache directory in future sessions, set `install` to `TRUE`.
 
 catrnav_detect_cache_dir()
-#> ℹ /tmp/Rtmpgi1IoE/example/cache
-#> [1] "/tmp/Rtmpgi1IoE/example/cache"
+#> ℹ /tmp/RtmpYugdQE/example/cache
+#> [1] "/tmp/RtmpYugdQE/example/cache"
 
 # Restore the initial cache.
 catrnav_set_cache_dir(my_cache)
-#> ℹ CatastRoNav cache directory is /tmp/Rtmpgi1IoE/CatastRoNav.
+#> ℹ CatastRoNav cache directory is /tmp/RtmpYugdQE/CatastRoNav.
 #> ℹ To reuse this cache directory in future sessions, set `install` to `TRUE`.
 identical(my_cache, catrnav_detect_cache_dir())
-#> ℹ /tmp/Rtmpgi1IoE/CatastRoNav
+#> ℹ /tmp/RtmpYugdQE/CatastRoNav
 #> [1] TRUE
 # }
 
 catrnav_detect_cache_dir()
-#> ℹ /tmp/Rtmpgi1IoE/CatastRoNav
-#> [1] "/tmp/Rtmpgi1IoE/CatastRoNav"
+#> ℹ /tmp/RtmpYugdQE/CatastRoNav
+#> [1] "/tmp/RtmpYugdQE/CatastRoNav"
 ```
