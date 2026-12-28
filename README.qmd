@@ -27,10 +27,9 @@ library(CatastRoNav)
 <!-- badges: start -->
 
 [![rOpenSpain](https://ropenspain.github.io/rostemplate/reference/figures/ropenspain-badge.svg)](https://ropenspain.es/)
-[![CatastRoNav status
-badge](https://ropenspain.r-universe.dev/badges/CatastRoNav)](https://ropenspain.r-universe.dev/CatastRoNav)
-[![R CMD check status](https://github.com/rOpenSpain/CatastRoNav/actions/workflows/roscron-check-standard.yaml/badge.svg)](https://github.com/rOpenSpain/CatastRoNav/actions/workflows/roscron-check-standard.yaml)
-[![Test coverage](https://codecov.io/gh/rOpenSpain/CatastRoNav/branch/main/graph/badge.svg)](https://app.codecov.io/gh/rOpenSpain/CatastRoNav)
+[![r-universe](https://ropenspain.r-universe.dev/badges/CatastRoNav)](https://ropenspain.r-universe.dev/CatastRoNav)
+[![R-CMD-check](https://github.com/rOpenSpain/CatastRoNav/actions/workflows/roscron-check-standard.yaml/badge.svg)](https://github.com/rOpenSpain/CatastRoNav/actions/workflows/roscron-check-standard.yaml)
+[![codecov](https://codecov.io/gh/rOpenSpain/CatastRoNav/branch/main/graph/badge.svg)](https://app.codecov.io/gh/rOpenSpain/CatastRoNav)
 [![DOI: 10.5281/zenodo.6366407](https://img.shields.io/badge/DOI-10.5281/zenodo.6366407-blue)](https://doi.org/10.5281/zenodo.6366407)
 [![Project status: active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 
@@ -118,7 +117,7 @@ provided "as is" without warranties of any kind, either express or implied.
 Data source: [**SITNA** -- Government of
 Navarre](https://geoportal.navarra.es/es/inspire).
 
-## Examples
+## Usage
 
 ### Retrieve features with the WFS service
 
@@ -181,6 +180,14 @@ deprecated `cache = FALSE` argument with a temporary cache path:
 catrnav_atom_get_parcels(201, cache_dir = tempdir())
 ```
 
+## Contributing
+
+See the [source code and issue
+tracker](https://github.com/rOpenSpain/CatastRoNav) on **GitHub** and the
+[contributing
+guide](https://ropenspain.github.io/CatastRoNav/CONTRIBUTING.html) before
+proposing changes.
+
 ## Citation
 
 ```{r}
@@ -196,11 +203,6 @@ A **BibTeX** entry for **LaTeX** users is:
 #| comment: ''
 toBibtex(citation("CatastRoNav"))
 ```
-
-## Contributing
-
-See the [source code and issue
-tracker](https://github.com/rOpenSpain/CatastRoNav) on **GitHub**.
 
 ## See also
 

@@ -7,12 +7,9 @@
 <!-- badges: start -->
 
 [![rOpenSpain](https://ropenspain.github.io/rostemplate/reference/figures/ropenspain-badge.svg)](https://ropenspain.es/)
-[![CatastRoNav status
-badge](https://ropenspain.r-universe.dev/badges/CatastRoNav)](https://ropenspain.r-universe.dev/CatastRoNav)
-[![R CMD check
-status](https://github.com/rOpenSpain/CatastRoNav/actions/workflows/roscron-check-standard.yaml/badge.svg)](https://github.com/rOpenSpain/CatastRoNav/actions/workflows/roscron-check-standard.yaml)
-[![Test
-coverage](https://codecov.io/gh/rOpenSpain/CatastRoNav/branch/main/graph/badge.svg)](https://app.codecov.io/gh/rOpenSpain/CatastRoNav)
+[![r-universe](https://ropenspain.r-universe.dev/badges/CatastRoNav)](https://ropenspain.r-universe.dev/CatastRoNav)
+[![R-CMD-check](https://github.com/rOpenSpain/CatastRoNav/actions/workflows/roscron-check-standard.yaml/badge.svg)](https://github.com/rOpenSpain/CatastRoNav/actions/workflows/roscron-check-standard.yaml)
+[![codecov](https://codecov.io/gh/rOpenSpain/CatastRoNav/branch/main/graph/badge.svg)](https://app.codecov.io/gh/rOpenSpain/CatastRoNav)
 [![DOI:
 10.5281/zenodo.6366407](https://img.shields.io/badge/DOI-10.5281/zenodo.6366407-blue)](https://doi.org/10.5281/zenodo.6366407)
 [![Project status:
@@ -101,7 +98,7 @@ implied.
 Data source: [**SITNA** – Government of
 Navarre](https://geoportal.navarra.es/es/inspire).
 
-## Examples
+## Usage
 
 ### Retrieve features with the WFS service
 
@@ -164,6 +161,14 @@ path:
 catrnav_atom_get_parcels(201, cache_dir = tempdir())
 ```
 
+## Contributing
+
+See the [source code and issue
+tracker](https://github.com/rOpenSpain/CatastRoNav) on **GitHub** and
+the [contributing
+guide](https://ropenspain.github.io/CatastRoNav/CONTRIBUTING.html)
+before proposing changes.
+
 ## Citation
 
 <p>
@@ -185,11 +190,6 @@ A **BibTeX** entry for **LaTeX** users is:
       url = {https://ropenspain.github.io/CatastRoNav/},
       abstract = {Provides access to public spatial data from the Cadastre of Navarre through its INSPIRE ATOM feeds, Web Feature Service and Web Map Service endpoints provided by the Government of Navarre through the Sistema de Información Territorial de Navarra (SITNA). Supports complete municipal dataset downloads, bounding box feature queries and georeferenced map image downloads for addresses, buildings and cadastral parcels.},
     }
-
-## Contributing
-
-See the [source code and issue
-tracker](https://github.com/rOpenSpain/CatastRoNav) on **GitHub**.
 
 ## See also
 
