@@ -93,7 +93,7 @@ Work with cadastral buildings:
 
 s <- catrnav_atom_get_buildings("Iru<U+00F1>a")
 #> ✖ The download request could not be completed.
-#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [filescartografia.navarra.es]: Failed to connect to filescartografia.navarra.es port 443 after 135035 ms: Could not connect to server
+#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [filescartografia.navarra.es]: Failed to connect to filescartografia.navarra.es port 443 after 135007 ms: Could not connect to server
 #> Returning `NULL` because the download failed.
 
 library(ggplot2)

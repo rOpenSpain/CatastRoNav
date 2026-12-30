@@ -98,7 +98,7 @@ downtown <- c(-1.646812, 42.814528, -1.638036, 42.820320)
 
 cp <- catrnav_wfs_get_parcels_bbox(downtown, srs = 4326)
 #> ✖ The download request could not be completed.
-#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [inspire.navarra.es]: Failed to connect to inspire.navarra.es port 443 after 134642 ms: Could not connect to server
+#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [inspire.navarra.es]: Failed to connect to inspire.navarra.es port 443 after 134519 ms: Could not connect to server
 #> Returning `NULL` because the download failed.
 
 library(ggplot2)
