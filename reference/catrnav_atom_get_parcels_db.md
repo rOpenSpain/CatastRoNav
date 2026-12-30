@@ -85,7 +85,7 @@ Work with cadastral parcels:
 ``` r
 catrnav_atom_get_parcels_db_all()
 #> ✖ The download request could not be completed.
-#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [filescartografia.navarra.es]: Failed to connect to filescartografia.navarra.es port 443 after 134456 ms: Could not connect to server
+#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [filescartografia.navarra.es]: Failed to connect to filescartografia.navarra.es port 443 after 134679 ms: Could not connect to server
 #> Returning `NULL` because the download failed.
 #> NULL
 ```
